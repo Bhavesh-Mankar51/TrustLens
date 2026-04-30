@@ -1,0 +1,17 @@
+{
+  "features": [
+    "velocity_1h",
+    "geo_distance_km",
+    "amount_deviation_pct",
+    "is_new_device",
+    "is_new_merchant_category",
+    "hour_of_day",
+    "amount_log",
+    "day_of_week"
+  ],
+  "auc_roc": 0.9978,
+  "avg_precision": 0.9907,
+  "training_samples": 22899,
+  "best_iteration": 480,
+  "version": "1.0.0"
+}
